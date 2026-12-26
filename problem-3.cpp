@@ -1,3 +1,7 @@
+// You need to take a singly linked list of integer value as input and print the difference between the maximum and minimum value of the singly linked list.
+
+// Note: You must use singly linked list to solve this problem, otherwise you will not get marks.
+
 #include <bits/stdc++.h>
 using namespace std;
 
