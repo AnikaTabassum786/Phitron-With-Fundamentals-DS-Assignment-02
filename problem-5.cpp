@@ -43,6 +43,11 @@ void check_duplicate(Node *head)
         freq[tmp->val]++;
         if (freq[tmp->val] > 1)
         {
+            //10 10 20 30
+            //1st 10-prev
+            //2nd 10-tmp
+            //3rt 20-nextNode
+
             nextNode = tmp->next;
             prev->next=nextNode;
             delete tmp;
